@@ -17,6 +17,7 @@ const services = [
   { label: "Website Packages", href: "/packages" },
   { label: "Website Management", href: "/website-management" },
   { label: "Vehicle Wraps", href: "/services/vehicle-wraps" },
+  { label: "Event Graphics", href: "/services/event-graphics" },
 ];
 
 const company = [
