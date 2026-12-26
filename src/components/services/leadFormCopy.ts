@@ -125,6 +125,15 @@ export const LEAD_FORM: Record<string, LeadFormCopy> = {
     cta: "Get my wrap quote",
     value: 150,
   },
+  "event-graphics": {
+    eyebrow: "Free event quote",
+    headline: "When's the event?",
+    blurb:
+      "Give us the date, the venue, and what you're picturing. We'll come back with what's possible in time and one flat price.",
+    messagePlaceholder: "Event date, venue, what you need",
+    cta: "Get my event quote",
+    value: 75,
+  },
   "seo": {
     eyebrow: "No dashboards until we talk",
     headline: "Tell us what isn't working.",
